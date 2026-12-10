@@ -19,12 +19,12 @@ Me gusta llevar los productos de punta a punta: relevar con el cliente, diseñar
 
 ### Stack
 
-**Backend:** Java, Spring Boot, PHP, Node.js, APIs REST
-**Frontend y mobile:** React, React Native, Expo, TypeScript, JavaScript, Next.js
-**Datos:** MySQL, SQL
-**Testing:** Playwright (E2E), QA Automation
-**DevOps:** Docker, Linux, Git, GitHub Actions
-**Formas de trabajo:** Scrum, Kanban
+- **Backend:** Java, Spring Boot, PHP, Node.js, APIs REST
+- **Frontend y mobile:** React, React Native, Expo, TypeScript, JavaScript, Next.js
+- **Datos:** MySQL, SQL
+- **Testing:** Playwright (E2E), QA Automation
+- **DevOps:** Docker, Linux, Git, GitHub Actions
+- **Formas de trabajo:** Scrum, Kanban
 
 ### Contacto
 
