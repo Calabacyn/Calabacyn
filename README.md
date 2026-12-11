@@ -13,6 +13,7 @@ Me gusta llevar los productos de punta a punta: relevar con el cliente, diseñar
 
 | Proyecto | Qué es | Stack |
 |---|---|---|
+| [Mesa de ayuda](https://github.com/Calabacyn/mesa-de-ayuda) · [demo](https://calabacyn.github.io/mesa-de-ayuda/) | Sistema de tickets de soporte con plazos de respuesta (SLA), roles, notas internas, historial y tablero de indicadores | Java 21 · Spring Boot · JWT · React · TypeScript · JUnit · Playwright |
 | [QualityStore](https://github.com/Calabacyn/QualityStore) | E-commerce con una suite de pruebas end-to-end automatizadas que corre en CI | React · Node.js · Playwright · GitHub Actions |
 | [backend-gimnasio](https://github.com/Calabacyn/backend-gimnasio) | API REST de gestión de gimnasio con arquitectura en capas (prácticas profesionalizantes) | Java · Spring Boot · JPA · MySQL · Liquibase |
 | [SoliusLobbyCore](https://github.com/Calabacyn/SoliusLobbyCore) | Plugin de lobby para una red de Minecraft: persistencia de jugadores, economía, GUIs y mensajería entre servidores | Java 21 · Paper · BungeeCord |
